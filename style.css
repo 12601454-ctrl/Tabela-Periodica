@@ -1,0 +1,79 @@
+*{box-sizing: border-box;
+margin: 0;}
+
+
+table{width: 100%;
+height: 100vh;
+margin: auto;}
+
+td{width: 5%;
+height: 8vh;}
+
+
+.nmetais{border: solid;
+text-align: center;
+background-color: lightgreen;}
+
+.gasesnobres{border: solid;
+text-align: center;
+background-color: royalblue;}
+
+.transicao{border: solid;
+text-align: center;
+background-color: lightcoral;}
+
+.alcalinos{border: solid;
+text-align: center;
+background-color: darkorange}
+
+.terrosos{border: solid;
+text-align: center;
+background-color: gold;}
+
+.outrosmetais{border: solid;
+text-align: center;
+background-color: cadetblue;}
+
+.semimetais{border: solid;
+text-align: center;
+background-color: seagreen;}
+
+.halogenios{border: solid;
+text-align: center;
+background-color: lightblue;}
+
+.Lantanideos{border: solid;
+text-align: center;
+background-color: rgb(100, 201, 192);}
+
+.Actinideos{border: solid;
+text-align: center;
+background-color: rgb(209, 156, 207);}
+
+.boxnmetais{background-color: lightgreen;}
+.boxnmetais2{width: 5px;
+height: 5px;}
+
+.item{
+    display:flex;
+    align-items:center;
+  }
+  
+  .box{
+    width:14px;
+    height:14px;
+    margin-right:6px;
+    border:1px solid #000;
+  }
+  
+  
+  .nao-metais{background:lightgreen;}
+  .gases-nobres{background:royalblue;}
+  .metais-alcalinos{background:darkorange;}
+  .metais-alcalino-terrosos{background:gold;}
+  .semimetais{background:seagreen;}
+  .halogenios{background:lightblue;}
+  .outros-metais{background: cadetblue}
+  .metais-transicao{background: lightcoral}
+  .lantanideos{background:rgb(100, 201, 192);}
+  .actinideos{background:rgb(209, 156, 207);}
